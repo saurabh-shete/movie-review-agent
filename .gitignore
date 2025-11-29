@@ -1,0 +1,29 @@
+# Node
+node_modules/
+dist/
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# Build
+*.tsbuildinfo
+
+# Misc
+*.log
+*.sqlite
+*.sqlite3
+coverage/
+
+# Mastra
+.mastra/
